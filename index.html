@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Digital Resume Builder</title>
+  <meta charset="UTF-8">
+  <style>
+body {
+  font-family: 'Orbitron', 'Segoe UI', Arial, sans-serif;
+  background: #181C21;
+  color: #c5eafc;
+  margin: 0;
+  min-height: 100vh;
+}
+h1 {
+  color: #53e2ae;
+  text-shadow: 0 0 18px #53e2ae88, 0 0 2px #262c34;
+  font-size: 52px;
+  font-weight: 700;
+  margin-bottom: 36px;
+  text-align: center;
+  border-bottom: none;
+  padding-top: 38px;
+}
+form {
+  width: 420px;
+  margin: 0 auto 24px auto;
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+}
+.form-section {
+  margin-bottom: 24px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+.form-section label {
+  margin-bottom: 6px;
+  margin-left: 6px;
+  font-size: 22px;
+  color: #94cfff;
+  font-family: 'Orbitron', 'Segoe UI', Arial, sans-serif;
+  text-shadow: 0 0 6px #0ff9ff77;
+}
+input, textarea {
+  font-size: 17px;
+  margin-bottom: 16px;
+  border: none;
+  border-radius: 7px;
+  background: #22262dcc;
+  color: #53e2ae;
+  box-shadow: 0 0 8px 0 #53e2ae88 inset, 0 0 0 transparent;
+  outline: none;
+  width: 370px;
+  max-width: 100%;
+  padding: 10px;
+}
+input:focus, textarea:focus {
+  box-shadow: 0 0 12px #0ff9ff, 0 0 2px #292c34;
+}
+textarea { height: 64px; }
+
+button {
+  margin-top: 10px;
+  font-size: 16px;
+  padding: 8px 22px;
+  border-radius: 4px;
+  background: #111416;
+  color: #53e2ae;
+  border: 1px solid #53e2ae;
+  box-shadow: 0 0 8px #53e2ae55;
+  cursor: pointer;
+  transition: background .2s;
+  width: 200px;
+  margin-bottom: 14px;
+}
+button[type="button"] {
+  background: #30b150;
+}
+
+button:hover {
+  background: #23272e;
+  color: #0ff9ff;
+  border-color: #0ff9ff;
+}
+
+#resumePreview {
+  max-width: 720px;
+  margin: 38px auto 0 auto;
+  padding: 36px 32px;
+  background: rgba(25, 25, 40, 0.65);
+  backdrop-filter: blur(6px);
+  border-radius: 16px;
+  box-shadow: 0 0 40px #0ff9ff30, 0 2px 24px #0ff9ff15;
+  border: 2px solid #2b3a4e;
+  color: #c5eafc;
+}
+
+.resume-header h2 {
+  margin-bottom: 0;
+  font-size: 32px;
+  letter-spacing: 2px;
+  color: #53e2ae;
+  text-shadow: 0 0 18px #0ff9ff44;
+  font-weight: 700;
+}
+.resume-contact {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px;
+  margin-bottom: 22px;
+}
+.resume-contact p {
+  margin: 0;
+  font-size: 16px;
+  color: #0ff9ff;
+}
+.resume-section {
+  margin-bottom: 28px;
+  padding-left: 12px;
+  border-left: 2px solid #0ff9ffa0;
+}
+.resume-section h3 {
+  margin-bottom: 6px;
+  margin-top: 14px;
+  color: #53e2ae;
+  font-size: 22px;
+  font-family: 'Orbitron','Segoe UI',Arial,sans-serif;
+  border-bottom: 1.5px solid #292c34;
+  padding-bottom: 2px;
+  font-weight: 600;
+  text-shadow: 0 0 7px #0ff9ff99;
+  letter-spacing: .09em;
+}
+.resume-section p {
+  margin: 0;
+  font-size: 16px;
+  color: #c5eafc;
+}
+  </style>
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <h1>Digital Resume Builder</h1>
+  <form id="resumeForm">
+    <div class="form-section">
+      <label for="name">Name:</label>
+      <input type="text" name="name" id="name">
+    </div>
+    <div class="form-section">
+      <label for="email">Email:</label>
+      <input type="email" name="email" id="email">
+    </div>
+    <div class="form-section">
+      <label for="phone">Phone:</label>
+      <input type="text" name="phone" id="phone">
+    </div>
+    <div class="form-section">
+      <label for="address">Address:</label>
+      <input type="text" name="address" id="address">
+    </div>
+    <div class="form-section">
+      <label for="objective">Objective:</label>
+      <textarea name="objective" id="objective"></textarea>
+    </div>
+    <div class="form-section">
+      <label for="qualifications">Qualifications:</label>
+      <textarea name="qualifications" id="qualifications" placeholder="E.g. BCA from XYZ University, 2026"></textarea>
+    </div>
+    <div class="form-section">
+      <label for="certifications">Certifications:</label>
+      <textarea name="certifications" id="certifications" placeholder="E.g. AWS Certified, 2025"></textarea>
+    </div>
+    <div class="form-section">
+      <label for="skills">Skills:</label>
+      <textarea name="skills" id="skills" placeholder="E.g. JavaScript, Node.js, HTML, CSS"></textarea>
+    </div>
+    <div class="form-section">
+      <label for="volunteerings">Volunteerings:</label>
+      <textarea name="volunteerings" id="volunteerings" placeholder="E.g. Blood Donation Camp 2024"></textarea>
+    </div>
+    <div class="form-section">
+      <label for="strengths">Strengths:</label>
+      <textarea name="strengths" id="strengths" placeholder="E.g. Problem solving, Teamwork"></textarea>
+    </div>
+    <div class="form-section">
+      <label for="languages">Languages Known:</label>
+      <textarea name="languages" id="languages" placeholder="E.g. English, Hindi, French"></textarea>
+    </div>
+    <button type="submit">Generate Resume</button>
+    <button type="button" id="downloadPdfBtn">Download as PDF</button>
+  </form>
+  <hr>
+  <h2 style="color:#53e2ae; text-shadow: 0 0 8px #0ff9ff88; text-align:center; font-size:30px;">Live Resume Preview</h2>
+  <div id="resumePreview"></div>
+
+  <script>
+    const form = document.getElementById('resumeForm');
+    const preview = document.getElementById('resumePreview');
+
+    function preserveLineBreaks(str) {
+      return (str || '').replace(/(?:\r?\n)/g, '<br>');
+    }
+
+    function renderPreview() {
+      const fd = new FormData(form);
+      preview.innerHTML = `
+        <div class="resume-header">
+          <h2>${fd.get('name') || 'Your Name'}</h2>
+          <div class="resume-contact">
+            <p><strong>Email:</strong> ${fd.get('email') || ''}</p>
+            <p><strong>Phone:</strong> ${fd.get('phone') || ''}</p>
+            <p><strong>Address:</strong> ${fd.get('address') || ''}</p>
+          </div>
+        </div>
+        <div class="resume-section"><h3>Objective</h3>
+          <p>${preserveLineBreaks(fd.get('objective'))}</p></div>
+        <div class="resume-section"><h3>Qualifications</h3>
+          <p>${preserveLineBreaks(fd.get('qualifications'))}</p></div>
+        <div class="resume-section"><h3>Certifications</h3>
+          <p>${preserveLineBreaks(fd.get('certifications'))}</p></div>
+        <div class="resume-section"><h3>Skills</h3>
+          <p>${preserveLineBreaks(fd.get('skills'))}</p></div>
+        <div class="resume-section"><h3>Volunteerings</h3>
+          <p>${preserveLineBreaks(fd.get('volunteerings'))}</p></div>
+        <div class="resume-section"><h3>Strengths</h3>
+          <p>${preserveLineBreaks(fd.get('strengths'))}</p></div>
+        <div class="resume-section"><h3>Languages Known</h3>
+          <p>${preserveLineBreaks(fd.get('languages'))}</p></div>
+      `;
+    }
+
+    form.addEventListener('input', renderPreview);
+
+    // Prevent page reload on submit for now
+    form.addEventListener('submit', function(e){
+      e.preventDefault();
+      renderPreview();
+    });
+
+    renderPreview();
+
+    // PDF Export button functionality
+    document.getElementById('downloadPdfBtn').addEventListener('click', function() {
+      html2pdf().from(document.getElementById('resumePreview')).save('MyResume.pdf');
+    });
+  </script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/html2pdf.js/0.9.2/html2pdf.bundle.min.js"></script>
+</body>
+</html>
